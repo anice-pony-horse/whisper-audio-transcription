@@ -25,7 +25,6 @@ if ":" in raw_device:
 else:
     DEVICE = raw_device
 
-
 app = FastAPI()
 
 app.add_middleware(
